@@ -1,0 +1,11 @@
+if else ladder
+
+for loop
+while loop
+do while loop
+switch case
+
+functions
+
+
+
