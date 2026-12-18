@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/MOHAMMED SIDDIQ/OneDrive/Desktop/Code/C/.vscode",
-      "program": "c:/Users/MOHAMMED SIDDIQ/OneDrive/Desktop/Code/C/.vscode/build/Debug/outDebug",
+      "cwd": "c:/Users/MOHAMMED SIDDIQ/OneDrive/Microsoft Copilot Chat Files/Desktop/Code/C",
+      "program": "c:/Users/MOHAMMED SIDDIQ/OneDrive/Microsoft Copilot Chat Files/Desktop/Code/C/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
