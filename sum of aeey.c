@@ -1,24 +1,24 @@
-#include <stdio.h>
-void main(){
-    int a[100],i,n,small,max;
+#include<stdio.h>
+int main(){
+    int a[50],i,j,n,temp;
     printf("enter array size");
     scanf("%d",&n);
     printf("enter array elements");
     for(i=0;i<n;i++){
         scanf("%d",&a[i]);
     }
-    max =a[0];
-    small=a[0];
-    for(i=1;i<n;i++){
-        if(a[i]>max){
-            max = a[i];
+    for(i=0;i<n;i++){
+        for(j=i+1;i<n;j++){
+        if(a[i]>temp){
+            temp=a[i];
+            a[i]=a[j];
+            a[j]= temp;
         }
     }
-    for(i=1;i<n;i++){
-        if(a[i]<small){
-            small = a[i];
-        }
+}
+    printf("elements is ascending order are");
+    for(i=0;i<n;i++){
+        printf("%d",a[i]);
     }
-    printf("largest element is  %d\n",max);
-    printf("smallest is %d",small);
+    return 0;
 }
